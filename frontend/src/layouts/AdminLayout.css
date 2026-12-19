@@ -1,0 +1,384 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.admin-layout {
+    min-height: 100vh;
+    background: #f3f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOP NAVBAR */
+
+.admin-topbar {
+    height: 82px;
+    width: 100%;
+    background: #142640;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 45px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.admin-logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.admin-logo span {
+    color: #f5a623;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 16px;
+}
+
+.topbar-right button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    background: #dc3030;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.topbar-right button:hover {
+    background: #b91c1c;
+}
+
+/* SIDEBAR */
+
+.admin-sidebar {
+    position: fixed;
+    top: 82px;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    background: #142640;
+    padding: 30px 10px;
+    overflow-y: auto;
+}
+
+.admin-sidebar h4 {
+    color: #94a8c0;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin: 12px 14px 25px;
+}
+
+.admin-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-sidebar nav a,
+.sidebar-disabled {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-radius: 7px;
+    color: #edf2f7;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.admin-sidebar nav a:hover,
+.admin-sidebar nav a.active {
+    background: #29476d;
+    color: #ffc247;
+}
+
+.sidebar-disabled {
+    color: #edf2f7;
+    cursor: default;
+}
+
+/* MAIN CONTENT */
+
+.admin-main-content {
+    margin-left: 260px;
+    padding: 112px 38px 40px;
+    min-height: 100vh;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .admin-topbar {
+        padding: 0 15px;
+        height: 70px;
+    }
+
+    .admin-sidebar {
+        top: 70px;
+        width: 190px;
+    }
+
+    .admin-main-content {
+        margin-left: 190px;
+        padding: 95px 15px 25px;
+    }
+
+    .topbar-right {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .topbar-right button {
+        padding: 9px 12px;
+    }
+}
+
+/* VEHICLE MANAGEMENT BUTTONS */
+
+.employee-management-page button {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* ADD VEHICLE BUTTON */
+
+.employee-management-page button:first-of-type {
+    background-color: #2563eb;
+    color: white;
+}
+
+.employee-management-page button:first-of-type:hover {
+    background-color: #1d4ed8;
+}
+
+/* REFRESH BUTTON */
+
+.employee-management-page button:nth-of-type(2) {
+    background-color: #e2e8f0;
+    color: #263248;
+}
+
+.employee-management-page button:nth-of-type(2):hover {
+    background-color: #cbd5e1;
+}
+
+/* DELETE BUTTON */
+
+.employee-management-page table button {
+    background-color: #dc2626;
+    color: white;
+    padding: 7px 14px;
+}
+
+.employee-management-page table button:hover {
+    background-color: #b91c1c;
+}
+.employee-management-page .refresh-btn {
+    background-color: #e2e8f0;
+    color: #263248;
+    border: 1px solid #cbd5e1;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.employee-management-page .refresh-btn:hover {
+    background-color: #cbd5e1;
+    color: #14243d;
+}
+
+
+/* DEPARTMENT MANAGEMENT */
+
+.department-page {
+    padding: 25px;
+    background: #f4f6fa;
+    min-height: 80vh;
+    border-radius: 10px;
+}
+
+.department-page h2 {
+    color: #14243d;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.department-page button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.department-page button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* ADD BUTTON */
+
+.btn-add {
+    background: #14243d;
+    color: white;
+}
+
+/* REFRESH BUTTON */
+
+.btn-refresh {
+    background: #e0e7f1;
+    color: #14243d;
+}
+
+/* EDIT BUTTON */
+
+.btn-edit {
+    background: #2563eb;
+    color: white;
+}
+
+/* DELETE BUTTON */
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+}
+
+/* SAVE BUTTON */
+
+.btn-save {
+    background: #198754;
+    color: white;
+}
+
+/* CANCEL BUTTON */
+
+.btn-cancel {
+    background: #6c757d;
+    color: white;
+}
+
+/* DEPARTMENT TABLE */
+
+.department-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.department-table th {
+    background: #14243d;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.department-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #263248;
+}
+
+.department-table tbody tr:hover {
+    background: #f1f5f9;
+}
+
+.department-table th:last-child,
+.department-table td:last-child {
+    text-align: center;
+}
+
+/* DEPARTMENT FORM */
+
+.department-form {
+    background: white;
+    padding: 30px;
+    max-width: 550px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.department-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #263248;
+}
+
+.department-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.department-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+/* LOADING / EMPTY MESSAGE */
+
+.department-message {
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .department-page {
+        padding: 15px;
+    }
+
+    .department-table {
+        font-size: 12px;
+    }
+
+    .department-table th,
+    .department-table td {
+        padding: 9px 6px;
+    }
+
+    .department-page button {
+        margin-bottom: 8px;
+    }
+
+    .department-form {
+        padding: 20px;
+    }
+}

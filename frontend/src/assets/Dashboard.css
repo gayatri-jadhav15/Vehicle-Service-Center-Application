@@ -1,0 +1,801 @@
+.dashboard-container {
+    min-height: 100vh;
+    background: #f0f4f8;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-content {
+    padding: 40px;
+}
+
+.dashboard-content h1 {
+    color: #14243d;
+    margin-bottom: 10px;
+}
+
+.dashboard-content h2 {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card button {
+    background: #14243d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dashboard-card button:hover {
+    background: #263f65;
+}
+
+@media (max-width: 768px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =================================
+   EMPLOYEE MANAGEMENT & EDIT PAGE
+================================= */
+
+.dashboard-container {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f4f7fc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-content {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-content h1 {
+    color: #14243d;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.dashboard-content h2 {
+    color: #263b5a;
+    margin: 20px 0;
+}
+
+.dashboard-content p {
+    color: #68778d;
+    margin-bottom: 20px;
+}
+
+/* TOP BUTTONS */
+
+.dashboard-content > button {
+    background: #244b78;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin: 8px 8px 20px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.dashboard-content > button:hover {
+    background: #14243d;
+}
+
+/* EMPLOYEE TABLE */
+
+.dashboard-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.dashboard-content table th {
+    background: #14243d;
+    color: white;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.dashboard-content table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e5eaf1;
+    color: #35445c;
+    font-size: 14px;
+}
+
+.dashboard-content table tr:hover {
+    background: #f1f5fb;
+}
+
+/* TABLE ACTION BUTTONS */
+
+.dashboard-content table button {
+    border: none;
+    padding: 8px 14px;
+    margin: 3px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #2474c6;
+}
+
+.edit-btn:hover {
+    background: #155493;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #a71d2a;
+}
+
+/* EDIT EMPLOYEE FORM */
+
+.dashboard-content form {
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.dashboard-content form label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #263b5a;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.dashboard-content form input,
+.dashboard-content form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5e1;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    background: #ffffff;
+    color: #263248;
+    transition: 0.3s;
+}
+
+.dashboard-content form input:focus,
+.dashboard-content form select:focus {
+    border-color: #2474c6;
+    box-shadow: 0 0 0 3px rgba(36, 116, 198, 0.12);
+}
+
+/* FORM BUTTONS */
+
+.dashboard-content form button {
+    padding: 11px 20px;
+    margin: 22px 10px 0 0;
+    border: none;
+    border-radius: 6px;
+    background: #2474c6;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dashboard-content form button:hover {
+    background: #155493;
+}
+
+.dashboard-content form button[type="button"] {
+    background: #68778d;
+}
+
+.dashboard-content form button[type="button"]:hover {
+    background: #4b596d;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+    .dashboard-container {
+        padding: 12px;
+    }
+
+    .dashboard-content {
+        padding: 18px;
+    }
+
+    .dashboard-content table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .dashboard-content h1 {
+        font-size: 23px;
+    }
+
+    .dashboard-content form {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   AUTOCARE - EMPLOYEE MANAGEMENT PAGE
+========================================== */
+
+.employee-management-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 45px 4%;
+    background: #f1f5fb;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.employee-management-page h1 {
+    text-align: center;
+    font-size: 38px;
+    color: #14243d;
+    margin-bottom: 12px;
+}
+
+.employee-management-page p {
+    text-align: center;
+    font-size: 18px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* MANAGEMENT BUTTONS */
+
+.employee-management-page > button {
+    padding: 13px 22px;
+    margin: 8px 10px 25px 0;
+    border: none;
+    border-radius: 7px;
+    background: #244b78;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.employee-management-page > button:hover {
+    background: #14243d;
+    transform: translateY(-2px);
+}
+
+/* EMPLOYEE LIST HEADING */
+
+.employee-management-page h2 {
+    color: #14243d;
+    font-size: 26px;
+    margin: 10px 0 20px;
+}
+
+/* TABLE */
+
+.employee-management-page table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.employee-management-page table th {
+    background: #14243d;
+    color: white;
+    padding: 19px 16px;
+    font-size: 17px;
+    text-align: center;
+    border: none;
+}
+
+.employee-management-page table td {
+    padding: 18px 16px;
+    font-size: 16px;
+    text-align: center;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    border-left: none;
+    border-right: none;
+}
+
+.employee-management-page table tr:last-child td {
+    border-bottom: none;
+}
+
+.employee-management-page table tbody tr:hover {
+    background: #edf4fc;
+}
+
+/* EDIT AND DELETE */
+
+.employee-management-page .edit-btn,
+.employee-management-page .delete-btn {
+    padding: 10px 19px;
+    margin: 4px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.employee-management-page .edit-btn {
+    background: #2474c6;
+}
+
+.employee-management-page .edit-btn:hover {
+    background: #155493;
+}
+
+.employee-management-page .delete-btn {
+    background: #dc3545;
+}
+
+.employee-management-page .delete-btn:hover {
+    background: #a71d2a;
+}
+
+
+/* ==========================================
+   AUTOCARE - EDIT EMPLOYEE PAGE
+========================================== */
+
+.edit-employee-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 4%;
+    background: #f1f5fb;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.edit-employee-page .dashboard-content {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 55px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.edit-employee-page h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #14243d;
+    margin-bottom: 30px;
+}
+
+/* FORM */
+
+.edit-employee-page form {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+}
+
+.edit-employee-page form label {
+    display: block;
+    margin: 23px 0 10px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #263b5a;
+}
+
+.edit-employee-page form input,
+.edit-employee-page form select {
+    display: block;
+    width: 100%;
+    min-height: 55px;
+    padding: 14px 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #263248;
+    font-size: 17px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.edit-employee-page form input:focus,
+.edit-employee-page form select:focus {
+    border-color: #2474c6;
+    box-shadow: 0 0 0 3px rgba(36, 116, 198, 0.13);
+}
+
+/* FORM BUTTONS */
+
+.edit-employee-page form button {
+    padding: 15px 28px;
+    margin: 30px 12px 15px 0;
+    border: none;
+    border-radius: 7px;
+    background: #2474c6;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-employee-page form button:hover {
+    background: #155493;
+}
+
+.edit-employee-page form button[type="button"] {
+    background: #64748b;
+}
+
+.edit-employee-page form button[type="button"]:hover {
+    background: #475569;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .employee-management-page {
+        padding: 25px 12px;
+    }
+
+    .employee-management-page h1 {
+        font-size: 28px;
+    }
+
+    .employee-management-page table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .edit-employee-page {
+        padding: 12px;
+    }
+
+    .edit-employee-page .dashboard-content {
+        padding: 25px 18px;
+    }
+
+    .edit-employee-page h1 {
+        font-size: 28px;
+    }
+}
+
+/* Instagram Style Employee Profile */
+
+.instagram-profile {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.instagram-profile-header {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 20px 40px;
+}
+
+.instagram-profile-photo {
+    width: 160px;
+    height: 160px;
+    min-width: 160px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #d62976;
+    padding: 5px;
+}
+
+.instagram-profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-initial {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #e8e8f5;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.instagram-profile-info {
+    flex: 1;
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-top h2 {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.employee-badge {
+    background: #e9f2ff;
+    color: #1769aa;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 45px;
+    margin: 20px 0;
+}
+
+.profile-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.profile-stats strong {
+    font-size: 17px;
+}
+
+.profile-stats span {
+    color: #777;
+    font-size: 13px;
+}
+
+.profile-bio h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.profile-bio p {
+    color: #555;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.profile-divider {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 30px 0;
+}
+
+.profile-details h3 {
+    margin-bottom: 25px;
+    font-size: 21px;
+}
+
+.profile-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.profile-detail {
+    padding: 15px;
+    background: #f8f9fc;
+    border-radius: 8px;
+}
+
+.profile-detail label {
+    display: block;
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.profile-detail p {
+    font-size: 15px;
+    font-weight: 500;
+    color: #222;
+}
+
+@media (max-width: 650px) {
+    .instagram-profile {
+        padding: 15px;
+    }
+
+    .instagram-profile-header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .profile-top {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .profile-stats {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .profile-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.edit-profile-btn {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #405de6;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.edit-profile-btn:hover {
+    background: #3048bd;
+}
+
+
+.edit-profile-card {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 30px;
+}
+
+.edit-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.edit-profile-grid label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.edit-profile-grid input,
+.edit-profile-grid select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+}
+
+.edit-profile-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.edit-profile-actions button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 7px;
+    background: #405de6;
+    color: white;
+    cursor: pointer;
+}
+
+.edit-profile-actions button:last-child {
+    background: #777;
+}
+
+.edit-profile-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+    .edit-profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.profile-photo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.change-photo-btn {
+    background: transparent;
+    border: none;
+    color: #405de6;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.change-photo-btn:hover {
+    color: #3048bd;
+    text-decoration: underline;
+}
+
+/* Employee Service Job Card Status */
+
+.status-select {
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    outline: none;
+    min-width: 125px;
+}
+
+/* Pending - Orange */
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+    border-color: #ffc107;
+}
+
+/* In Progress - Blue */
+.status-in-progress {
+    background-color: #cfe2ff;
+    color: #084298;
+    border-color: #0d6efd;
+}
+
+/* Completed - Green */
+.status-completed {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border-color: #198754;
+}
+
+.status-select:focus {
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
