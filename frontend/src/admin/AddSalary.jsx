@@ -194,10 +194,10 @@ function AddSalary() {
                     <h2>Salary Details</h2>
 
                     <label>Salary Month</label>
+
                     <input
-                        type="text"
+                        type="month"
                         name="salaryMonth"
-                        placeholder="Example: December 2026"
                         value={salary.salaryMonth}
                         onChange={handleChange}
                         required

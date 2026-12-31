@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import api from "../services/api";
@@ -22,15 +21,20 @@ function AddDepartment() {
         };
 
         try {
-            await api.post("/saveDepartment", department);
+            const response = await api.post("/saveDepartment", department);
 
             alert("Department added successfully!");
 
             navigate("/admin/departments");
 
         } catch (error) {
-            console.error("Error adding department:", error);
-            alert("Unable to add department!");
+            console.error("Save Department Error:", error);
+
+            alert(
+                error.response?.data?.message ||
+                error.response?.data ||
+                "Unable to add department!"
+            );
         }
     };
 

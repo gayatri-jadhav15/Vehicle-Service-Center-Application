@@ -203,26 +203,30 @@ function SalaryList() {
     }
 
     return (
-        <div className="container mt-4">
+        <div className="salary-page">
 
-            <h2>Salary Management</h2>
+            <div className="salary-header">
+                <div>
+                    <h2>Salary Management</h2>
+                    <p>Manage employee salaries and payment records</p>
+                </div>
 
-            {/* ADD SALARY BUTTON */}
-            <button
-                className="btn btn-primary"
-                onClick={() => navigate("/admin/add-salary")}
-            >
-                + Add New Salary
-            </button>
+                <button
+                    className="salary-add-btn"
+                    onClick={() => navigate("/admin/add-salary")}
+                >
+                    + Add New Salary
+                </button>
+            </div>
 
-            <div className="card p-3 mt-3">
+            <div className="salary-card">
 
                 <h4>All Employee Salaries</h4>
 
                 {/* SEARCH */}
                 <input
                     type="text"
-                    className="form-control mt-3 mb-3"
+                    className="salary-search"
                     placeholder="Search by Employee Name, Salary Month or Salary ID"
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
@@ -230,9 +234,9 @@ function SalaryList() {
 
                 <div className="table-responsive">
 
-                    <table className="table table-bordered table-striped">
+                    <table className="salary-table">
 
-                        <thead className="table-dark">
+                        <thead>
                             <tr>
                                 <th>Salary ID</th>
                                 <th>Employee ID</th>
@@ -281,7 +285,7 @@ function SalaryList() {
 
                                             {/* EDIT BUTTON */}
                                             <button
-                                                className="btn btn-warning btn-sm me-2 mb-1"
+                                                className="salary-btn salary-edit"
                                                 onClick={() =>
                                                     navigate(`/admin/edit-salary/${salary.salaryId}`)
                                                 }
@@ -291,7 +295,7 @@ function SalaryList() {
 
                                             {/* GENERATE PAYSLIP */}
                                             <button
-                                                className="btn btn-success btn-sm me-2 mb-1"
+                                                className="salary-btn salary-pdf"
                                                 onClick={() =>
                                                     generatePDF(salary.salaryId)
                                                 }
@@ -301,7 +305,7 @@ function SalaryList() {
 
                                             {/* DELETE BUTTON */}
                                             <button
-                                                className="btn btn-danger btn-sm me-2 mb-1"
+                                                className="salary-btn salary-delete"
                                                 onClick={() =>
                                                     deleteSalary(salary.salaryId)
                                                 }
@@ -313,8 +317,8 @@ function SalaryList() {
                                             <button
                                                 className={
                                                     salary.paymentStatus === "PAID"
-                                                        ? "btn btn-secondary btn-sm mb-1"
-                                                        : "btn btn-primary btn-sm mb-1"
+                                                        ? "salary-btn salary-status"
+                                                        : "salary-btn salary-status"
                                                 }
                                                 onClick={() =>
                                                     updateSalaryStatus(

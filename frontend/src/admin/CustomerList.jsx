@@ -24,15 +24,11 @@ function CustomerList() {
 
             const response = await api.get("/getAllCustomers");
 
-            console.log("Customer API Response:", response.data);
-            console.log("Response Type:", typeof response.data);
-
-            let data = response.data;
-
-            // Convert JSON string into JavaScript array
-            if (typeof data === "string") {
-                data = JSON.parse(data);
-            }
+            console.log("Response Data:", response.data);
+            console.log("Data Type:", typeof response.data);
+            console.log("Is Array:", Array.isArray(response.data));
+            console.log("Content Type:", response.headers["content-type"]);
+            const data = response.data;
 
             if (Array.isArray(data)) {
                 setCustomers(data);

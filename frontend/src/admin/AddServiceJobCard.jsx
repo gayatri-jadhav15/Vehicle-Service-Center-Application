@@ -92,15 +92,15 @@ function AddServiceJobCard() {
     };
 
     return (
-        <div className="employee-management-page">
+        <div className="service-job-title">
 
             <h2>Add Service Job Card</h2>
 
-            <form onSubmit={handleSubmit}>
+            <form onSubmit={handleSubmit} className="service-job-form">
 
                 {/* Start Date */}
                 <div>
-                    <label>Service Start Date</label>
+                    <label className="service-job-label">Service Start Date</label>
 
                     <input
                         type="date"
@@ -108,6 +108,7 @@ function AddServiceJobCard() {
                         value={jobCard.serviceStartDate}
                         onChange={handleChange}
                         required
+                        className="service-job-input"
                     />
                 </div>
 
@@ -115,7 +116,7 @@ function AddServiceJobCard() {
 
                 {/* End Date */}
                 <div>
-                    <label>Service End Date</label>
+                    <label className="service-job-label">Service End Date</label>
 
                     <input
                         type="date"
@@ -124,6 +125,7 @@ function AddServiceJobCard() {
                         onChange={handleChange}
                         min={jobCard.serviceStartDate}
                         required
+                        className="service-job-input"
                     />
                 </div>
 
@@ -131,7 +133,7 @@ function AddServiceJobCard() {
 
                 {/* Service Type */}
                 <div>
-                    <label>Service Type</label>
+                    <label className="service-job-label">Service Type</label>
 
                     <input
                         type="text"
@@ -140,6 +142,7 @@ function AddServiceJobCard() {
                         onChange={handleChange}
                         placeholder="Enter service type"
                         required
+                        className="service-job-input"
                     />
                 </div>
 
@@ -147,7 +150,7 @@ function AddServiceJobCard() {
 
                 {/* Description */}
                 <div>
-                    <label>Service Description</label>
+                    <label className="service-job-label">Service Description</label>
 
                     <textarea
                         name="serviceDescription"
@@ -155,6 +158,7 @@ function AddServiceJobCard() {
                         onChange={handleChange}
                         placeholder="Enter service description"
                         required
+                        className="service-job-input service-job-textarea"
                     />
                 </div>
 
@@ -162,13 +166,14 @@ function AddServiceJobCard() {
 
                 {/* Vehicle Dropdown */}
                 <div>
-                    <label>Select Vehicle</label>
+                    <label className="service-job-label">Select Vehicle</label>
 
                     <select
                         name="vehicleId"
                         value={jobCard.vehicleId}
                         onChange={handleChange}
                         required
+                        className="service-job-input"
                     >
                         <option value="">-- Select Vehicle --</option>
 
@@ -187,7 +192,7 @@ function AddServiceJobCard() {
 
                 {/* Employee Dropdown */}
                 <div>
-                    <label>Select Employee</label>
+                    <label className="service-job-label">Select Employee</label>
 
                     <select
                         name="employeeId"
@@ -210,11 +215,11 @@ function AddServiceJobCard() {
 
                 <br />
 
-                <button type="submit">
+                <button type="submit" className="service-job-save">
                     Save Service Job Card
                 </button>
 
-                <button
+                <button className="service-job-cancel"
                     type="button"
                     onClick={() => navigate("/admin/service-job-cards")}
                 >

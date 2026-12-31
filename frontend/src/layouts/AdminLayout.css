@@ -109,13 +109,28 @@
     cursor: default;
 }
 
+
 /* MAIN CONTENT */
 
 .admin-main-content {
+    width: calc(100% - 260px);
     margin-left: 260px;
-    padding: 112px 38px 40px;
+    padding: 112px 25px 40px;
     min-height: 100vh;
+    box-sizing: border-box;
+    background: #f3f5f9;
 }
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .admin-main-content {
+        width: calc(100% - 190px);
+        margin-left: 190px;
+        padding: 95px 12px 25px;
+    }
+}
+
 
 /* RESPONSIVE */
 
@@ -382,3 +397,709 @@
         padding: 20px;
     }
 }
+
+
+/* =================================
+   ADD VEHICLE FORM DESIGN
+================================= */
+
+.vehicle-form-page {
+    width: 100%;
+    padding: 10px 15px 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.vehicle-form-header {
+    margin-bottom: 25px;
+}
+
+.vehicle-form-header h1 {
+    color: #142640;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.vehicle-form-header p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* MAIN FORM CARD */
+
+.vehicle-form-card {
+    background: #ffffff;
+    max-width: 950px;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e2e8f0;
+}
+
+.vehicle-form-card h2 {
+    color: #142640;
+    font-size: 21px;
+    margin: 0 0 8px;
+}
+
+.vehicle-form-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 24px;
+}
+
+/* FORM GRID */
+
+.vehicle-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 25px;
+}
+
+.vehicle-form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.vehicle-form-group label {
+    color: #263248;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.vehicle-form-group input,
+.vehicle-form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 10px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #263248;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.vehicle-form-group input:focus,
+.vehicle-form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.vehicle-form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.vehicle-customer-field {
+    grid-column: 1 / -1;
+}
+
+/* CAR / BIKE DETAILS SECTION */
+
+.vehicle-details-section {
+    margin-top: 32px;
+    padding: 25px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 9px;
+}
+
+.vehicle-details-section h2 {
+    color: #142640;
+}
+
+/* FORM BUTTONS */
+
+.vehicle-form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.vehicle-form-actions button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vehicle-save-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.vehicle-save-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.vehicle-cancel-btn {
+    background: #e2e8f0;
+    color: #263248;
+}
+
+.vehicle-cancel-btn:hover {
+    background: #cbd5e1;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .vehicle-form-card {
+        padding: 22px;
+    }
+
+    .vehicle-form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .vehicle-customer-field {
+        grid-column: auto;
+    }
+
+    .vehicle-details-section {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .vehicle-form-page {
+        padding: 5px;
+    }
+
+    .vehicle-form-header h1 {
+        font-size: 23px;
+    }
+
+    .vehicle-form-card {
+        padding: 16px;
+    }
+
+    .vehicle-form-actions {
+        flex-direction: column;
+    }
+
+    .vehicle-form-actions button {
+        width: 100%;
+    }
+}
+
+/* Salary Management Page */
+
+.salary-page {
+    padding: 25px;
+    background: #f5f7fb;
+    min-height: 100vh;
+}
+
+.salary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.salary-header h2 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #243247;
+    margin-bottom: 5px;
+}
+
+.salary-header p {
+    color: #778399;
+    margin: 0;
+}
+
+.salary-add-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.salary-add-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Salary Card */
+
+.salary-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.salary-card h4 {
+    color: #243247;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Search */
+
+.salary-search {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #dce2eb;
+    border-radius: 7px;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.salary-search:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+/* Salary Table */
+
+.salary-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+.salary-table thead {
+    background: #243b55;
+    color: white;
+}
+
+.salary-table th {
+    padding: 15px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.salary-table td {
+    padding: 14px 12px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 14px;
+    color: #465367;
+    border-bottom: 1px solid #e9edf3;
+}
+
+.salary-table tbody tr:hover {
+    background: #f1f6ff;
+}
+
+.salary-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Payment Status */
+
+.salary-table .badge {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Action Buttons */
+
+.salary-btn {
+    border: none;
+    border-radius: 5px;
+    padding: 7px 11px;
+    margin: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.salary-edit {
+    background: #f59e0b;
+    color: white;
+}
+
+.salary-pdf {
+    background: #16a34a;
+    color: white;
+}
+
+.salary-delete {
+    background: #dc3545;
+    color: white;
+}
+
+.salary-status {
+    background: #2563eb;
+    color: white;
+}
+
+.salary-btn:hover {
+    opacity: 0.85;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .salary-page {
+        padding: 12px;
+    }
+
+    .salary-card {
+        padding: 12px;
+    }
+
+    .salary-header h2 {
+        font-size: 22px;
+    }
+
+    .salary-add-btn {
+        width: 100%;
+    }
+}
+
+
+/* Salary Page Alignment Fix */
+
+.salary-page {
+    position: static;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 25px 15px;
+    box-sizing: border-box;
+}
+
+/* Center Header */
+
+.salary-header {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 25px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Center Salary Card */
+
+.salary-card {
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 22px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+/* Prevent Table Overflow */
+
+.salary-card .table-responsive {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+
+.salary-table {
+    width: 100%;
+    min-width: 1000px;
+    table-layout: auto;
+    border-collapse: collapse;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .salary-page {
+        padding: 12px;
+    }
+
+    .salary-card {
+        padding: 12px;
+    }
+
+    .salary-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .salary-add-btn {
+        width: 100%;
+    }
+}
+
+/* Salary Table Horizontal Scroll Fix */
+
+.salary-card .table-responsive {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #8293a8 #e9edf3;
+}
+
+.salary-table {
+    width: 100%;
+    min-width: 1100px;
+    white-space: nowrap;
+}
+
+.salary-table th,
+.salary-table td {
+    padding: 14px 10px;
+}
+
+/* Action Column */
+
+.salary-table th:last-child,
+.salary-table td:last-child {
+    min-width: 260px;
+    text-align: center;
+}
+
+/* Visible scrollbar in Chrome */
+
+.salary-card .table-responsive::-webkit-scrollbar {
+    height: 9px;
+}
+
+.salary-card .table-responsive::-webkit-scrollbar-track {
+    background: #e9edf3;
+    border-radius: 10px;
+}
+
+.salary-card .table-responsive::-webkit-scrollbar-thumb {
+    background: #8293a8;
+    border-radius: 10px;
+}
+
+/* Reduce Left Space and Expand Salary Content */
+
+.salary-page {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 25px 20px;
+    margin: 0;
+}
+
+/* Move Header and Card Closer to Sidebar */
+
+.salary-header,
+.salary-card {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+
+/* Table */
+
+.salary-card .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.salary-table {
+    width: 100%;
+    min-width: 1100px;
+}
+
+/* Shift Salary Content Towards Sidebar */
+
+.salary-page {
+    position: relative;
+    left: -100px;
+    width: calc(100% + 100px);
+    box-sizing: border-box;
+}
+
+/* Keep mobile layout normal */
+
+@media (max-width: 768px) {
+    .salary-page {
+        left: 0;
+        width: 100%;
+    }
+}
+
+/* =====================================
+   ADD SERVICE JOB CARD
+===================================== */
+
+.service-job-form-page {
+    width: 100%;
+    padding: 15px 20px 35px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.service-job-title {
+    color: #142640;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* FORM CARD */
+
+.service-job-form {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+/* FORM GROUP */
+
+.service-job-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.service-job-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* LABEL */
+
+.service-job-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #263b5a;
+    margin-bottom: 9px;
+}
+
+/* INPUTS AND DROPDOWNS */
+
+.service-job-input {
+    width: 100%;
+    height: 46px;
+    padding: 11px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #263248;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.service-job-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+.service-job-input::placeholder {
+    color: #94a3b8;
+}
+
+/* DESCRIPTION */
+
+.service-job-textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+
+.service-job-save,
+.service-job-cancel {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 10px;
+}
+
+.service-job-save {
+    background: #2563eb;
+    color: white;
+}
+
+.service-job-save:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.service-job-cancel {
+    background: #e2e8f0;
+    color: #263248;
+}
+
+.service-job-cancel:hover {
+    background: #cbd5e1;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .service-job-form-page {
+        padding: 12px;
+    }
+
+    .service-job-form {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 18px;
+    }
+
+    .service-job-group.full-width {
+        grid-column: auto;
+    }
+
+    .service-job-title {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-job-form {
+        padding: 16px;
+    }
+
+    .service-job-save,
+    .service-job-cancel {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+
